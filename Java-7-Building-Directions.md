@@ -1,20 +1,14 @@
-1. After cloning into the active workspace, create a **New Java Project** named `Blockade-Runner`.
+1. Follow Instructions in the README first.
 2. Configure project to use jdk1.7:
   1. **Project Settings > Java Compiler > Compiler Compliance Level**: `1.7`
   2. **Project Settings > Java Build Path > Libraries** Remove any existing libraries
   3. **Project Settings > Java Build Path > Libraries > Add Library > JRE System** choose jdk1.7
-3. Add [`core.jar`](http://rsranger65.github.io/Blockade-Runner/libs/processing_core-2.2.1.jar) for **Processing 2.2.1** to the classpath.
-4. Add `build.xml` as a **Builder**: (**Project Settings > Builders > New > Ant Builder**)
-  1. **Buildfile**: `${project_loc}/build.xml`
-  2. **Base Directory**: `${project_loc}`
-5. Deselect **Project > Build Automatically**.
-6. Setup source folders: **Project Settings > Java Build Path > Source Folders**
+3. Setup source folders: **Project Settings > Java Build Path > Source Folders**
   1. Remove `src/`
   2. Add `convert/`
-6. Build and run as `net.kopeph.convert.Java8to7`.
-7. Add `src-7` to the source folder list.
-8. Build and run as necessary as `net.kopeph.ld31.LD31`.
-9. When ready, to export, export as a **Runnable Jar**, and place the `res` folder next to the `.jar` file.
+4. Build and run as `net.kopeph.convert.Java8to7`.
+5. Add `src-7` to the source folder list.
+6. Build and run as necessary as `net.kopeph.ld31.LD31`.
 
 Caveats with supporting Java 7
 ------------------------------
