@@ -1,6 +1,3 @@
-Building Directions (Eclipse Java 7)
-------------------------------------
-
 1. After cloning into the active workspace, create a **New Java Project** named `Blockade-Runner`.
 2. Configure project to use jdk1.7:
   1. **Project Settings > Java Compiler > Compiler Compliance Level**: `1.7`
